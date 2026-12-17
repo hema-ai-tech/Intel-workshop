@@ -1,0 +1,110 @@
+# Day 1 – Introduction to Data and Data Preprocessing
+
+## 1. Introduction to Data
+
+- Data refers to a set of observations or measurements used to train Machine Learning models.
+- The performance of Machine Learning models depends on the quality and quantity of available data.
+- Machine Learning algorithms cannot be trained without data.
+- Artificial Intelligence, automation, and data analysis are powered by large amounts of data.
+
+## 2. Types of Data – Based on Representation
+
+There are four types of data based on representation:
+
+**1. Continuous Data**
+- Features measured in numbers.
+- Examples: Height, Age.
+
+**2. Discrete Data**
+- Numerical data that can be counted.
+- Example: Number of working days.
+
+**3. Nominal Data**
+- Represents categories without any order.
+- Example: Gender (Male/Female).
+
+**4. Ordinal Data**
+- Represents categories with a meaningful order.
+- Example: Grades (S, A, B, C, D, E, F).
+
+## 3. Types of Data – Based on Structure
+
+**Structured Data**
+- Data organized in rows and columns.
+- Examples: Spreadsheets and databases.
+
+**Unstructured Data**
+- Data that is not organized in a predefined format.
+- Examples: Text, Images, and Videos.
+
+**Semi-Structured Data**
+- Data that has some organizational properties but does not follow a fixed table structure.
+- Examples: JSON and XML.
+
+## 4. Exploratory Data Analysis (EDA)
+
+Exploratory Data Analysis (EDA) is the process of exploring, summarizing, and visualizing data to understand its structure, identify patterns, detect anomalies, and find relationships between variables before applying Machine Learning or statistical models.
+
+**Importance of EDA:**
+- Understands the dataset, features, and data types.
+- Identifies patterns and relationships between variables.
+- Detects errors and outliers.
+- Identifies important features for building models.
+- Helps select suitable Machine Learning techniques.
+
+## 5. Questions to Ask Before Data Cleaning
+
+Before cleaning a dataset, we should check:
+
+- Does the data make sense?
+- Does the data match the column labels?
+- Does the data follow the rules for that field?
+- Do the summary statistics of numerical data make sense?
+
+## 6. Handling Missing Values
+
+Missing values occur when some information is not available in a dataset.
+
+**Methods to Handle Missing Values:**
+
+**1. Delete Rows or Columns**
+- Delete rows if they contain an insignificant amount of missing data.
+- Delete columns if they contain more than 75% missing values.
+
+**2. Mean, Median, and Mode**
+- Mean or Median can be used for numerical data.
+- Mode is used for categorical data.
+
+**3. Algorithm Imputation**
+- Some Machine Learning algorithms support handling missing values.
+- Examples: KNN, Naive Bayes, and Random Forest.
+
+**4. Predicting Missing Values**
+- A prediction model is used to estimate missing values.
+- The dataset without missing values becomes the training set.
+- The missing values are treated as target variables.
+
+## 7. Handling Outliers
+
+Outliers are values that differ significantly from other observations in a dataset.
+
+The five-number summary consists of:
+
+1. Minimum – Smallest value excluding outliers.
+2. First Quartile (Q1) – 25th percentile.
+3. Median (Q2) – Middle value or 50th percentile.
+4. Third Quartile (Q3) – 75th percentile.
+5. Maximum – Largest value excluding outliers.
+
+The Interquartile Range (IQR) is used to identify outliers.
+
+**IQR = Q3 - Q1**
+
+The commonly used outlier boundaries are:
+
+- Lower boundary = Q1 - 1.5 × IQR
+- Upper boundary = Q3 + 1.5 × IQR
+
+## Day 1 Summary
+
+Today we studied the fundamentals of data, different types of data, Exploratory Data Analysis, missing value handling, and outlier detection.
