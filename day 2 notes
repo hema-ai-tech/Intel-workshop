@@ -1,0 +1,193 @@
+# Day 2 – Data Visualization, Preprocessing and Machine Learning Fundamentals
+
+## 1. Data Visualization
+
+Data Visualization is the graphical representation of data to understand it more clearly.
+
+**Importance:**
+- Makes data easier to understand.
+- Helps analyze and summarize data.
+- Identifies trends and patterns.
+- Provides meaningful insights.
+
+## 2. Types of Data Visualization
+
+**1. Histogram**
+- Represents the frequency distribution of numerical data.
+
+**2. Bar Chart**
+- Represents the total observations in different categories.
+
+**3. Box Plot**
+- Displays data distribution using the five-number summary.
+
+**4. Pie Chart**
+- Represents the percentage of data in each category.
+
+**5. Pair Plot**
+- Shows pairwise relationships between variables.
+
+**6. Scatter Plot**
+- Represents the relationship and correlation between two numerical variables.
+
+**7. Violin Plot**
+- Used to visualize the distribution of numerical data.
+
+**8. Line Chart**
+- Tracks changes over time.
+- Commonly used for time-series data.
+
+**9. Strip Plot**
+- Displays data points based on categorical variables.
+
+**10. Heatmap**
+- Uses colors to represent values and relationships in data.
+
+## 3. Feature Scaling
+
+Feature Scaling is the process of rescaling feature values into a common scale.
+
+It helps bring different measurements into a comparable range.
+
+There are two important methods:
+
+**1. Standardization (Standard Scaler)**
+
+- Converts features so that their mean becomes 0 and standard deviation becomes 1.
+- Uses the standard normal distribution.
+
+Formula:
+
+Z = (X - Mean) / Standard Deviation
+
+**2. Normalization (Min-Max Scaler)**
+
+- Scales feature values between 0 and 1.
+
+Formula:
+
+X_normalized = (X - X_min) / (X_max - X_min)
+
+## 4. Data Imbalance
+
+Data Imbalance occurs when the number of observations in different classes is unequal.
+
+Example:
+- Fraud: 7.1%
+- Non-Fraud: 92.9%
+
+An imbalanced dataset contains more observations in one class than another.
+
+## 5. Handling Data Imbalance
+
+Two common methods are:
+
+**1. Undersampling**
+- Reduces the number of samples in the majority class.
+- Helps balance the dataset.
+
+**2. Oversampling**
+- Increases the number of samples in the minority class.
+- Can be performed by duplicating minority-class samples.
+
+## 6. Feature Encoding
+
+Feature Encoding converts categorical data into numerical values so that Machine Learning algorithms can process it.
+
+Methods of Feature Encoding:
+
+1. One-Hot Encoding – Creates separate binary columns for each category.
+2. Dummy Encoding – Uses binary columns while dropping one category.
+3. Effect Encoding – Represents the reference category using -1.
+4. Label Encoding – Assigns a unique numerical label to each category.
+5. Ordinal Encoding – Assigns numerical values according to category order.
+6. Count Encoding – Replaces categories with their frequency counts.
+7. Binary Encoding – Converts category labels into binary representations.
+
+## 7. Data Splitting
+
+Data Splitting is the process of dividing a dataset into separate parts for training and evaluating a Machine Learning model.
+
+Two common approaches:
+
+**1. Training and Testing**
+- Training data is used to train the model.
+- Testing data is used to evaluate the model.
+
+**2. Training, Validation and Testing**
+- Training data: Used to train the model.
+- Validation data: Used to tune the model.
+- Testing data: Used for final model evaluation.
+
+## 8. Challenges Before Machine Learning
+
+Traditional rule-based systems have some limitations:
+
+- Rule-based systems fail in real-life scenarios.
+- Hand-coding systems is difficult.
+- Programs may fail outside testing scenarios.
+- Traditional programs may not be suitable for practical situations.
+
+## 9. Introduction to Machine Learning
+
+Machine Learning is the science of making computers learn and act like humans by feeding them data and information without being explicitly programmed.
+
+**Benefits of Machine Learning:**
+- Powerful data processing.
+- Analyzing complex and big data.
+- Better decision-making and prediction.
+- Affordable data management.
+- Quicker processing.
+- Accurate results.
+
+## 10. Processes Involved in Machine Learning
+
+The main processes are:
+
+1. Data Gathering
+2. Data Preprocessing
+3. Model Training
+4. Model Testing
+5. Model Tuning
+6. Prediction
+
+## 11. Types of Machine Learning
+
+**1. Supervised Learning**
+- Learns from labeled historical data.
+- Uses input and corresponding output.
+- Predicts future outcomes based on past data.
+
+**2. Unsupervised Learning**
+- Works with unlabeled data.
+- Finds hidden patterns and relationships.
+- Groups similar observations.
+
+**3. Reinforcement Learning**
+- Learns through feedback.
+- Makes decisions and receives rewards or penalties.
+- Improves through repeated learning.
+
+## 12. Machine Learning Algorithms
+
+The slides introduce three important algorithm categories:
+
+- Classification
+- Regression
+- Association
+
+**Classification**
+- A supervised learning technique.
+- Classifies observations into predefined categories.
+
+**Regression**
+- A supervised learning technique.
+- Predicts numerical values based on previous information.
+
+**Clustering**
+- An unsupervised learning technique.
+- Groups observations based on similarities.
+
+## Day 2 Summary
+
+Today we studied data visualization techniques, feature scaling, data imbalance, feature encoding, data splitting, Machine Learning fundamentals, its processes, and different learning types.
